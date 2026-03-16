@@ -1,0 +1,84 @@
+<app-navbar></app-navbar>
+<div class="ml-64 p-8 bg-slate-950 min-h-screen text-white">
+
+<div class="flex justify-between items-center mb-8">
+
+<h1 class="text-3xl font-bold">Alerts Center</h1>
+
+<div class="flex gap-4">
+
+<button class="bg-slate-700 px-4 py-2 rounded-lg">
+Notification Settings
+</button>
+
+<button class="bg-green-500 text-black px-4 py-2 rounded-lg">
+Clear Resolved
+</button>
+
+</div>
+
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+<!-- ALERT LIST -->
+<div class="lg:col-span-2 bg-slate-900 rounded-xl p-6">
+
+<h2 class="mb-4 font-semibold">Latest Feed</h2>
+
+<div *ngFor="let alert of alerts"
+class="border-b border-slate-700 p-4 flex justify-between items-center">
+
+<div>
+
+<h3 class="font-semibold">{{alert.title}}</h3>
+
+<p class="text-gray-400 text-sm">
+{{alert.location}} • {{alert.time}}
+</p>
+
+</div>
+
+<span
+class="px-2 py-1 text-xs rounded"
+[ngClass]="{
+'bg-red-500': alert.type==='critical',
+'bg-yellow-500': alert.type==='warning',
+'bg-blue-500': alert.type==='info'
+}">
+{{alert.type}}
+</span>
+
+</div>
+
+</div>
+
+<!-- ALERT DETAILS -->
+<div class="bg-slate-900 rounded-xl p-6">
+
+<h2 class="text-xl font-semibold mb-4">
+Unusual Water Flow Detected
+</h2>
+
+<p class="text-gray-400 mb-4">
+Continuous water flow detected for 45 minutes.
+Possible leak or faucet left running.
+</p>
+
+<button class="bg-green-500 text-black px-4 py-2 rounded w-full mb-3">
+Shut Off Main Water Valve
+</button>
+
+<button class="bg-slate-700 px-4 py-2 rounded w-full mb-3">
+Mute Alerts for 1 Hour
+</button>
+
+<button class="border border-slate-700 px-4 py-2 rounded w-full">
+Mark as Resolved
+</button>
+
+</div>
+
+</div>
+
+</div>

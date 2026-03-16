@@ -1,0 +1,53 @@
+<div class="w-64 h-screen bg-slate-900 text-gray-300 fixed">
+
+<div class="flex items-center gap-2 p-6 text-green-400 text-xl font-bold">
+🌿 EcoPilot
+</div>
+
+  <!-- USER -->
+    <div class="px-6 mb-6 flex items-center gap-3">
+
+        <div class="w-8 h-8 bg-green-400 rounded-full flex items-center justify-center text-black font-bold">
+            {{username?.charAt(0)}}
+        </div>
+
+        <span class="text-white font-semibold">
+          Welcome,{{username}}
+        </span>
+
+    </div>
+
+<nav class="mt-6">
+
+<a (click)="dashboard()" class="flex items-center gap-3 px-6 py-3 hover:bg-green-500/10 hover:text-green-400">
+
+Dashboard
+
+</a>
+
+<a (click)="appliances()" class="flex items-center gap-3 px-6 py-3 hover:bg-green-500/10 hover:text-green-400">
+
+Appliances
+
+</a>
+
+<a (click)="sensors()" class="flex items-center gap-3 px-6 py-3 hover:bg-green-500/10 hover:text-green-400">
+
+Sensors
+
+</a>
+
+<a (click)="alerts()" class="flex items-center gap-3 px-6 py-3 hover:bg-green-500/10 hover:text-green-400">
+
+Alerts
+
+</a>
+<a (click)="settings()" class="flex items-center gap-3 px-6 py-3 hover:bg-green-500/10 hover:text-green-400">
+
+Settings
+
+</a>
+
+</nav>
+
+</div>

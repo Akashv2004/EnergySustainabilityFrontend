@@ -1,0 +1,103 @@
+<app-navbar></app-navbar>
+<div class="ml-64 p-8 bg-slate-950 min-h-screen text-white">
+
+<h1 class="text-3xl font-bold mb-8">System Settings</h1>
+
+<div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+
+<!-- LEFT MENU -->
+<div class="bg-slate-900 rounded-xl p-4">
+
+<button class="block w-full text-left p-3 rounded bg-green-500 text-black mb-2">
+Account Settings
+</button>
+
+<button class="block w-full text-left p-3 hover:bg-slate-800 rounded">
+Notifications
+</button>
+
+<button class="block w-full text-left p-3 hover:bg-slate-800 rounded">
+Device Management
+</button>
+
+<button class="block w-full text-left p-3 hover:bg-slate-800 rounded">
+Integrations
+</button>
+
+<button class="block w-full text-left p-3 hover:bg-slate-800 rounded">
+System Preferences
+</button>
+
+</div>
+
+<!-- PROFILE CARD -->
+<div class="lg:col-span-3 bg-slate-900 rounded-xl p-8">
+
+<h2 class="text-xl font-semibold mb-6">Profile Information</h2>
+
+<div class="flex items-center gap-6 mb-6">
+
+<div class="w-16 h-16 bg-slate-700 rounded-full flex items-center justify-center">
+👤
+</div>
+
+<button class="bg-green-500 text-black px-4 py-2 rounded-lg">
+Change Photo
+</button>
+
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+<input
+class="bg-slate-800 p-3 rounded-lg"
+[(ngModel)]="user.firstName"
+placeholder="First Name"
+/>
+
+<input
+class="bg-slate-800 p-3 rounded-lg"
+[(ngModel)]="user.lastName"
+placeholder="Last Name"
+/>
+
+</div>
+
+<input
+class="bg-slate-800 p-3 rounded-lg w-full mt-6"
+[(ngModel)]="user.email"
+placeholder="Email"
+/>
+
+<div class="flex justify-end gap-4 mt-8">
+
+<button class="bg-slate-700 px-4 py-2 rounded">
+Cancel
+</button>
+
+<button class="bg-green-500 text-black px-4 py-2 rounded">
+Save Changes
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SECURITY -->
+<div class="bg-slate-900 rounded-xl p-8 mt-8">
+
+<h2 class="text-xl font-semibold mb-4">Security</h2>
+
+<div class="flex justify-between items-center">
+
+<p>Two-Factor Authentication</p>
+
+<input type="checkbox" [(ngModel)]="twoFactor">
+
+</div>
+
+</div>
+
+</div>

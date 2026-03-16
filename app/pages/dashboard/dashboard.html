@@ -1,0 +1,148 @@
+<!-- <app-sidenavbar></app-sidenavbar> -->
+<app-navbar></app-navbar>
+
+<div class="ml-64 pt-20 px-8 bg-slate-950 min-h-screen text-white">
+
+<h1 class="text-2xl font-bold mb-6">
+Eco Dashboard
+</h1>
+
+<!-- STAT CARDS -->
+
+<div class="grid grid-cols-4 gap-6 mb-8">
+
+<div class="bg-slate-800 p-6 rounded-xl">
+
+<p class="text-gray-400 text-sm">
+Energy Today
+</p>
+
+<h2 class="text-3xl text-green-400 font-bold">
+24.8
+</h2>
+
+<p class="text-gray-500 text-sm">
+kWh
+</p>
+
+</div>
+
+
+<div class="bg-slate-800 p-6 rounded-xl">
+
+<p class="text-gray-400 text-sm">
+Water Consumed
+</p>
+
+<h2 class="text-3xl text-blue-400 font-bold">
+312
+</h2>
+
+<p class="text-gray-500 text-sm">
+Liters
+</p>
+
+</div>
+
+
+<div class="bg-slate-800 p-6 rounded-xl">
+
+<p class="text-gray-400 text-sm">
+Estimated Cost
+</p>
+
+<h2 class="text-3xl font-bold">
+18.42
+</h2>
+
+<p class="text-gray-500 text-sm">
+USD
+</p>
+
+</div>
+
+
+<div class="bg-slate-800 p-6 rounded-xl">
+
+<p class="text-gray-400 text-sm">
+Efficiency Score
+</p>
+
+<h2 class="text-3xl text-green-400 font-bold">
+94
+</h2>
+
+<p class="text-gray-500 text-sm">
+Points
+</p>
+
+</div>
+
+</div>
+
+<!-- CHART + CONTROLS -->
+
+<div class="grid grid-cols-3 gap-6">
+
+<!-- Chart Panel -->
+
+<div class="col-span-2 bg-slate-800 p-6 rounded-xl">
+
+<h3 class="mb-4 font-semibold">
+Historical Usage Trends
+</h3>
+
+<canvas id="energyChart" height="200"></canvas>
+
+</div>
+
+
+<!-- Quick Controls -->
+
+<div class="bg-slate-800 p-6 rounded-xl">
+
+<h3 class="mb-4 font-semibold">
+Quick Controls
+</h3>
+
+<div class="space-y-4">
+
+<div class="flex justify-between items-center">
+
+<span>Living Room AC</span>
+
+<input type="checkbox" class="toggle">
+
+</div>
+
+<div class="flex justify-between items-center">
+
+<span>Smart Sprinklers</span>
+
+<input type="checkbox">
+
+</div>
+
+<div class="flex justify-between items-center">
+
+<span>Outdoor Lights</span>
+
+<input type="checkbox">
+
+</div>
+
+<div class="flex justify-between items-center">
+
+<span>Kitchen TV</span>
+
+<input type="checkbox">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>

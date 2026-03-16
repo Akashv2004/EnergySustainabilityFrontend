@@ -1,0 +1,77 @@
+<div class="min-h-screen flex items-center justify-center bg-slate-900 text-white">
+
+<div class="bg-slate-800 p-10 rounded-xl w-[420px]">
+
+<h2 class="text-2xl font-bold text-center mb-6">
+Create Account
+</h2>
+
+<!-- NAME -->
+
+<div class="mb-4">
+
+<label class="text-gray-400 text-sm">
+Name
+</label>
+
+<input
+type="text"
+[(ngModel)]="name"
+class="w-full mt-2 bg-slate-700 p-3 rounded-lg"
+/>
+
+</div>
+
+<!-- EMAIL -->
+
+<div class="mb-4">
+
+<label class="text-gray-400 text-sm">
+Email
+</label>
+
+<input
+type="email"
+[(ngModel)]="email"
+class="w-full mt-2 bg-slate-700 p-3 rounded-lg"
+/>
+
+</div>
+
+<!-- PASSWORD -->
+
+<div class="mb-6">
+
+<label class="text-gray-400 text-sm">
+Password
+</label>
+
+<input
+type="password"
+[(ngModel)]="password"
+class="w-full mt-2 bg-slate-700 p-3 rounded-lg"
+/>
+
+</div>
+
+<button
+(click)="register()"
+class="w-full bg-green-400 text-black font-semibold py-3 rounded-lg">
+
+Register
+
+</button>
+
+<p class="text-center text-gray-400 mt-4">
+
+Already have account?
+
+ <a (click)="login()" class="text-green-400 cursor-pointer">
+            Login
+ </a>
+
+</p>
+
+</div>
+
+</div>

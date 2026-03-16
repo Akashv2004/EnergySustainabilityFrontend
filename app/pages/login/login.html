@@ -1,0 +1,133 @@
+<div class="min-h-screen flex">
+
+  <!-- LEFT SIDE IMAGE -->
+  <div class="hidden lg:flex w-1/2 relative">
+
+    <img src="assets/windmill.jpg" class="absolute inset-0 w-full h-full object-cover" />
+
+    <div class="absolute inset-0 bg-green-900/30"></div>
+
+    <div class="relative z-10 p-16 text-white">
+
+      <div class="flex items-center mb-10">
+        <span class="text-2xl font-bold">EcoPilot</span>
+      </div>
+
+      <h1 class="text-5xl font-bold leading-tight mb-6">
+        Powering a <span class="underline">Smarter</span>, <br />
+        Greener Future.
+      </h1>
+
+      <p class="text-gray-200 italic mb-6">
+        "The greatest threat to our planet is the belief that someone else
+        will save it."
+      </p>
+
+      <p class="text-sm text-gray-300">
+        — Robert Swan
+      </p>
+
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE LOGIN -->
+  <div class="w-full lg:w-1/2 flex items-center justify-center bg-slate-900">
+
+    <div class="w-[420px]">
+
+      <div class="text-center mb-8">
+
+        <div class="text-green-400 text-4xl mb-4">
+          🌿
+        </div>
+
+        <h2 class="text-2xl font-semibold text-white">
+          Welcome Back
+        </h2>
+
+        <p class="text-gray-400 text-sm">
+          Enter your credentials to access your sustainability dashboard
+        </p>
+
+      </div>
+
+      <!-- SOCIAL LOGIN -->
+
+      <div class="flex gap-4 mb-6">
+
+        <button class="flex-1 border border-gray-700 rounded-lg py-3 text-white hover:bg-gray-800">
+          Google
+        </button>
+
+        <button class="flex-1 border border-gray-700 rounded-lg py-3 text-white hover:bg-gray-800">
+          Apple
+        </button>
+
+      </div>
+
+      <div class="text-center text-gray-500 text-sm mb-6">
+        OR CONTINUE WITH EMAIL
+      </div>
+
+      <!-- EMAIL -->
+
+      <div class="mb-4">
+
+        <label class="text-gray-400 text-sm">
+          Email Address
+        </label>
+
+        <input type="email" [(ngModel)]="email"
+          class="w-full mt-2 bg-slate-800 border border-gray-700 rounded-lg p-3 text-white" />
+
+      </div>
+
+      <!-- PASSWORD -->
+
+      <div class="mb-4">
+
+        <label class="text-gray-400 text-sm">
+          Password
+        </label>
+
+        <input type="password" [(ngModel)]="password"
+          class="w-full mt-2 bg-slate-800 border border-gray-700 rounded-lg p-3 text-white" />
+
+        <!-- REMEMBER -->
+
+        <div class="flex items-center justify-between mb-6">
+
+          <label class="flex items-center text-gray-400 text-sm">
+            <input type="checkbox" class="mr-2">
+            Remember this device
+          </label>
+
+          <a class="text-green-400 text-sm cursor-pointer">
+            Forgot password?
+          </a>
+
+        </div>
+
+        <!-- LOGIN BUTTON -->
+        <button (click)="login()" class="w-full bg-green-400 text-black font-semibold py-3 rounded-lg">
+
+          Sign In →
+
+        </button>
+
+        <!-- REGISTER -->
+
+        <p class="text-center text-gray-400 mt-6 text-sm">
+
+          Don't have an account?
+          <span (click)="Create()" class="text-green-400 cursor-pointer">
+            Create an account
+          </span>
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
